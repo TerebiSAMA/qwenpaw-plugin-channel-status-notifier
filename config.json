@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "channel": "feishu",
+  "online_text": "🟢 已上线，可以开聊啦~",
+  "offline_text": "🔴 已离线，暂时无法继续对话。",
+  "probe_interval": 15,
+  "offline_confirm": 2,
+  "startup_wait_seconds": 120,
+  "feishu_app_id": "",
+  "feishu_app_secret": "",
+  "receive_id_type": "open_id",
+  "receive_id": ""
+}
